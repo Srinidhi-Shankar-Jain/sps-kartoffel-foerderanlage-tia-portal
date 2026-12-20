@@ -19,16 +19,16 @@ Simulation einer SPS-gesteuerten Kartoffelförderanlage mit drei Förderbändern
 
 ## Dokumentation des SPS-Programms
 
-Die folgenden Bausteine bilden den Kern der Steuerungslogik. Die separaten PDF-Auszüge werden noch ergänzt.
+Die folgenden PDF-Auszüge dokumentieren den Hauptorganisationsbaustein und die zentralen Funktionsbausteine der SPS-Steuerung.
 
 | Baustein | Funktion |
 | --- | --- |
-| Main (OB1) | Aufruf und Verknüpfung der Steuerungsbausteine |
-| FB_Conveyor | Hand-/Automatikbetrieb, Motor- und Bewegungsstörungen sowie Quittierung |
-| FB_LineControl | Automatische Liniensteuerung und Verhinderung eines unbeabsichtigten Wiederanlaufs |
-| FB_StartSequence | Gestaffelter Anlauf nach der Anlaufwarnung |
-| FB_StopSequence | Gestaffeltes Abschalten der Förderbänder |
-| FB_LevelControl | Füllstandsregelung und Befüllanforderung |
+| [Main (OB1)](./Main_OB1.pdf) | Aufruf und Verknüpfung der Steuerungsbausteine |
+| [FB_Conveyor](./FB_Conveyor.pdf) | Hand-/Automatikbetrieb, Motor- und Bewegungsstörungen sowie Quittierung |
+| [FB_LineControl](./FB_LineControl.pdf) | Automatische Liniensteuerung und Verhinderung eines unbeabsichtigten Wiederanlaufs |
+| [FB_StartSequence](./FB_StartSequence.pdf) | Gestaffelter Anlauf nach der Anlaufwarnung |
+| [FB_StopSequence](./FB_StopSequence.pdf) | Gestaffeltes Abschalten der Förderbänder |
+| [FB_LevelControl](./FB_LevelControl.pdf) | Füllstandsregelung und Befüllanforderung |
 
 ## Ansichten der Simulation
 
